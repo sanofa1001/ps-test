@@ -1,0 +1,57 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+html,
+body,
+#root{
+  height: 100%;
+  min-height: 100%;
+  overflow: hidden;
+  background-color: rgb(0, 0, 0);
+  color-scheme: dark;
+  user-select: none;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+input,
+textarea,
+select {
+  user-select: text;
+}
+
+@layer components {
+  .app-select {
+    @apply w-full cursor-pointer rounded-lg border border-neutral-700/80 bg-neutral-800 px-3 py-2 text-sm text-white outline-none transition focus:border-blue-500;
+  }
+
+  .app-tab-button {
+    @apply flex-1 rounded-lg px-3 py-2.5 text-sm font-semibold transition;
+  }
+
+  .app-tab-button-active {
+    @apply bg-blue-600 text-white;
+  }
+
+  .app-tab-button-inactive {
+    @apply bg-neutral-700 text-neutral-300 hover:bg-neutral-600;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: linear-gradient(to bottom, black, #3f3f3f);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3c3c3c;
+  border-radius: 4px;
+}
